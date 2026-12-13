@@ -18,7 +18,7 @@ Tel +82-51-200-7630 · Fax +82-51-201-1419 · E-mail hwpark@dau.ac.kr
 - *“Regularization techniques in system identification for damage assessment of structures”* (Supervisor: Prof. Hae Sung Lee, Seoul National University)
 
 ## Experience
-- **Mar. 2018 – Present** Professor, Department of Civil Engineering, Dong-A University
+- **Mar. 2018 – Present** Professor, Department of Civil Engineering, Dong-A University; Dean of Planning and Head of the Glocal University Project Task Force (Nov. 2026 – present)
 - **Mar. 2013 – Feb. 2018** Associate Professor, Dong-A University; Vice Dean, College of Engineering (Feb. 2013 – Jan. 2015)
 - **Sep. 2007 – Feb. 2013** Assistant Professor, Dong-A University
 - **Mar. 2007 – Aug. 2007** Full-time Lecturer, Dong-A University
